@@ -53,7 +53,7 @@ jobs:
         run: go mod download
 
       - name: 🛡️ Run golangci-lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
 
   format-check:
     name: 📝 Format Check
@@ -75,7 +75,7 @@ jobs:
           go-version-file: go.mod
 
       - name: 🛡️ Install golangci-lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           install-only: true
 
